@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+body {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.formulario {
+  display: grid;
+  gap: 12px;
+  margin: 20px 0;
+}
